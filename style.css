@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #eef2f3;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  margin: 22px 0 16px 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 14px 18px;
+  width: fit-content;
+  margin: 0 auto 12px auto;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.controls label {
+  font-weight: 600;
+}
+
+.controls input,
+.controls button {
+  padding: 9px 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #cfd8dc;
+}
+
+.controls input {
+  background: #f8fafb;
+}
+
+.controls button {
+  background: #ffffff;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-weight: 600;
+}
+
+.controls button:hover {
+  background: #f1f5f9;
+}
+
+#resultCount {
+  text-align: center;
+  margin-bottom: 12px;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+#map {
+  height: 78vh;
+  width: 96%;
+  margin: auto;
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.leaflet-control-layers {
+  font-size: 15px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+.leaflet-control-zoom a {
+  border-radius: 0 !important;
+}
